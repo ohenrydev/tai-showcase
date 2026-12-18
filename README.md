@@ -43,7 +43,7 @@ Tai is a mobile-only Progressive Web App. You answer a few questions about your 
 
 Most training apps are built for the gym and for people who already know what they are doing. Karate practitioners have different needs. They train in the dojo several times a week, they need strength that helps kata and kumite, and they want high kicks without getting hurt. Many also have friends and family who want to start exercising but feel lost in a gym app.
 
-Tai started as a strength app for karate. Over time it grew to cover beginners, older adults and people who want to lose fat, because those were the people asking for it. Real users test each release on their phones and send feedback, and that feedback drives most of the changes.
+Tai started as a strength app for karate. Over time it grew to cover beginners, older adults and people who want to lose fat, because those were the people asking for it. I practice karate, and I test every release on myself first, in my own training and at the dojo. Feedback from other users drives most of the rest.
 
 The app suggests. It does not diagnose. There is no calorie burning talk, no BMI labels and no medical promises.
 
